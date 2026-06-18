@@ -1,0 +1,7 @@
+.env
+chroma_db/
+data/
+models/
+__pycache__/
+*.pyc
+.gradio/
